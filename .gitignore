@@ -1,0 +1,19 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 素材 / 产物（体积大且涉及版权，永远不要提交）
+raw/
+ogg/
+dataset/
+logs/
+*.pth
+*.index
+*.wav
+*.ogg
+*.mp3
+
+# 报告
+report.json
+*_report.json
